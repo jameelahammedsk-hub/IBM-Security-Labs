@@ -24,7 +24,6 @@ This repository contains hands-on labs and practical exercises completed during 
 ## Author
 Abdul Jameel A. Shaik  
 GitHub: [jameelahammedsk-hub](https://github.com/jameelahammedsk-hub)  
-LinkedIn: [Add your LinkedIn URL here]
 
 ## License
 Distributed under the MIT License.
